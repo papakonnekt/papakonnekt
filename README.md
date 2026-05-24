@@ -1,16 +1,23 @@
-## Hi there 👋
+[![GitHub Streak](https://streak-stats.demolab.com?user=papakonnekt&theme=dark)](https://git.io/streak-stats)
 
-<!--
-**papakonnekt/papakonnekt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👾 About
 
-Here are some ideas to get you started:
+Building autonomous agentic swarms, reverse-engineering complex behavioral patterns, and automating both digital and physical infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Current Obsessions
+
+- Java
+- Python
+- Automation
+- Organization
+- Reinforcement Learning
+
+## 🚧 Work in Progress
+
+### Project 1: Fully Autonomous OSRS Bot
+
+A comprehensive Java-based system designed to play the entirety of Old School RuneScape autonomously, leveraging custom reinforcement learning algorithms and dynamic behavioral scheduling to bypass advanced heuristic antiban detection.
+
+### Project 2: 3D Print File Organizer
+
+A specialized system for managing, sorting, and queuing print files to streamline hardware workflows. Currently 90% complete.
